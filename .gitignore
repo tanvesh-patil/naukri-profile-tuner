@@ -1,0 +1,8 @@
+# Personal data: never commit resumes, drafts or settings
+naukri-profile-tuner-data/
+*.pdf
+*.doc
+*.docx
+*.rtf
+.claude/settings.local.json
+.DS_Store
