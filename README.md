@@ -39,3 +39,7 @@ The scheduler keeps its settings and drafts in `~/naukri-profile-tuner-data/` on
 - More recruiter views are the goal, not a guarantee. Naukri does not publish how it ranks profiles.
 - Check [Naukri's terms](https://www.naukri.com/termsconditions) before letting any tool edit your profile.
 - This is an independent project, not affiliated with Naukri.com or Anthropic.
+
+## License
+
+[MIT](LICENSE)
